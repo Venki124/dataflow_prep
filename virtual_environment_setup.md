@@ -1,3 +1,6 @@
+0. update the pip
+To update, run: python.exe -m pip install --upgrade pip
+
 1. Create the Environment Run this command in your project terminal to create the venv folder.
 
 Command: python -m venv venv (Note: On Mac/Linux, use python3 -m venv venv if the above doesn't work)

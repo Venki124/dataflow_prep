@@ -1,0 +1,22 @@
+1. Activate your Environment (Crucial) You must be inside your venv so you only capture the libraries for this project, not everything on your computer.
+
+# Windows
+.\venv\Scripts\activate
+
+# Mac/Linux
+source venv/bin/activate
+
+1.1 if the 'requirements.txt' file exists, run using the below command.
+
+pip install -r requirements.txt
+
+2. install the libraries
+
+pip install apache-beam
+
+3. Freeze the Requirements Run this command. It tells pip to read all installed packages and write them into a text file.
+
+pip freeze > requirements.txt
+
+4.
+
